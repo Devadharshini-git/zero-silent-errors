@@ -1,0 +1,17 @@
+# Versions from the Patram 1.5 model card
+torch==2.10.0
+torchvision
+transformers==4.57.6
+accelerate
+huggingface_hub
+einops==0.8.1
+pillow
+numpy
+scipy
+scikit-learn
+matplotlib
+pytesseract
+datasets
+gradio
+pytest
+# Also needed (system package): tesseract-ocr
