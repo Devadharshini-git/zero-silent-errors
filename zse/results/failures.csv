@@ -1,0 +1,2 @@
+doc_id,field,truth,answer,accepted_at_main_rule
+cord-validation-1,cashprice,50.000,27.000,False
